@@ -71,6 +71,26 @@ python scripts/parse_question_bank.py          # 解析 + 校验 + 生成 questi
 python scripts/parse_question_bank.py --check  # 仅对现有 JSON 重新校验
 ```
 
+## 部署到 GitHub Pages（推荐分发方式）
+
+仓库已内置 `.github/workflows/deploy-pages.yml` 自动部署流水线（推送即自动：测试 → 类型检查 → 构建 → 部署）：
+
+1. 在 GitHub 新建**公开**仓库（如 `qbank-pwa`）；
+2. 仓库 Settings → Pages → Source 选 **GitHub Actions**；
+3. 本地推送：
+
+```powershell
+git remote add origin https://github.com/<你的用户名>/qbank-pwa.git
+git push -u origin main
+```
+
+4. 等 Actions 中 "Deploy to GitHub Pages" 变绿后，访问
+   `https://<你的用户名>.github.io/qbank-pwa/` 即可。
+   iPhone Safari 打开 → 分享 → 添加到主屏幕。
+
+以后更新：`git add -A && git commit -m "更新" && git push`，部署全自动；
+用户端打开应用会静默更新，刷题数据不受影响。
+
 ## iPhone 安装（添加到主屏幕）
 
 1. 把 `dist/` 部署到任意静态服务器（HTTPS 必需），例如本机局域网 `npx vite preview --host`。
