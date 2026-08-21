@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "single": 860,
+    "multi": 240,
+    "judge": 400,
+    "total": 1500
+  },
+  "checks": {
+    "expected": [
+      860,
+      240,
+      400,
+      1500
+    ],
+    "counts_ok": true,
+    "dup_ids": 0,
+    "dup_numbers": 0,
+    "missing_numbers": {
+      "single": 0,
+      "multi": 0,
+      "judge": 0
+    },
+    "empty_question": 0,
+    "empty_option_text": 0,
+    "bad_option_count": [],
+    "judge_with_options": 0,
+    "missing_answer": 0,
+    "bad_answer_format": [],
+    "bad_judge_answer": 0,
+    "answer_out_of_options": [],
+    "multi_single_letter_answer": [],
+    "missing_explanation": 0,
+    "short_options": [
+      [
+        117,
+        117,
+        "B",
+        "%"
+      ],
+      [
+        344,
+        344,
+        "A",
+        "3"
+      ],
+      [
+        344,
+        344,
+        "B",
+        "1"
+      ],
+      [
+        344,
+        344,
+        "C",
+        "5"
+      ]
+    ],
+    "bad_score": [],
+    "hard_ok": true
+  },
+  "anomalies": [],
+  "hard_ok": true
+}
